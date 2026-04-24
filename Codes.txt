@@ -15,6 +15,7 @@ from sklearn.linear_model import LogisticRegression
 import warnings
 warnings.filterwarnings('ignore')
 
+
 UC_2_final = pd.read_csv(r'D:/JupyterLab/MIMIC lab/UC_2_final.csv')
 
 # Rename the column 
